@@ -9,3 +9,4 @@
 * 1.09 - Globalize several variables 
 * 1.10 - Implementation of 'SolveRowPairs'
 * 1.11 - Implementation of 'SolveColPairs'
+* 1.12 - Implementation of 'SolveTrios'
