@@ -9,4 +9,9 @@
 * 1.09 - Globalize several variables 
 * 1.10 - Implementation of 'SolveRowPairs'
 * 1.11 - Implementation of 'SolveColPairs'
-* 1.12 - Implementation of 'SolveTrios'
+* 1.12 - Implementation of Trios functions and formatting changes
+* 1.13 - Implementation of Complete functions and solve once
+* 1.14 - Implementation of Solve Repeat
+* 1.15 - Beta Response
+* 1.16 - Tabled Buttons
+* 1.17 - Bootstrap Stylesheet
